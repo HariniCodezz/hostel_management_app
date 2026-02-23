@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Hostel Management App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Hostel Management App</h1>
+    <nav>
+      <a href="/">Home</a>
+    </nav>
+  </header>
+  <main>
+    <section id="login">
+      <h2> Login</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 2rem;">Access your hostel management dashboard.</p>
+      <form id="loginForm" class="full-width">
+        <div>
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+        <button type="submit"> Login</button>
+      </form>
+      <p id="message" style="margin-top: 1rem;"></p>
+      <button id="registerBtn" style="margin-top: 1rem; background: transparent; color: var(--primary-color); border: 2px solid var(--primary-color);">📝 Register New User</button>
+    </section>
+    <section id="register" style="display: none;">
+      <h2> Register</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 2rem;">Create a new account to access the system.</p>
+      <form id="registerForm" class="full-width">
+        <div>
+          <label for="regUsername">Username</label>
+          <input type="text" id="regUsername" name="regUsername" placeholder="Choose a username" required>
+        </div>
+        <div>
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword" name="regPassword" placeholder="Create a password" required>
+        </div>
+        <button type="submit"> Register</button>
+      </form>
+      <p id="regMessage" style="margin-top: 1rem;"></p>
+      <button onclick="document.getElementById('register').style.display='none'; document.getElementById('login').style.display='block';" style="margin-top: 1rem; background: transparent; color: var(--secondary-color); border: 2px solid var(--secondary-color);">⬅️ Back to Login</button>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
